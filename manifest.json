@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Media Only Feed",
+  "version": "1.0",
+  "description": "Hide text-only posts.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.twitter.com/*",
+        "*://*.x.com/*",
+        "*://*.bsky.app/*"
+      ],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
